@@ -21,21 +21,5 @@
     --radius-card: 24px;
     /* tarjetas e imagen de Nosotros */
 
-    --font-main: "Inter", Arial, sans-serif;
-    --space-section: 64px;
-    /* espacio arriba y abajo de cada sección */
-    --max-width: 1120px;
-    /* ancho máximo del contenido */
-}
 
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-body {
-    font-family: var(--font-main);
-    background-color: var(--color-bg);
-    color: var(--color-text);
 }
