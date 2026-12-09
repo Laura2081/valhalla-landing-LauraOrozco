@@ -1,0 +1,41 @@
+:root {
+    --color-bg: #0D121C;
+    /* fondo general */
+    --color-surface: #1C2333;
+    /* tarjetas de testimonios */
+    --color-footer: #1E293B;
+    /* pie de página */
+    --color-accent: #D6F98A;
+    /* botones, íconos, etiquetas */
+    --color-text: #FFFFFF;
+    /* títulos y texto principal */
+    --color-muted: #8A93A6;
+    /* párrafos secundarios */
+    --color-on-accent: #0D121C;
+    /* texto encima del lima */
+    --color-error: #FF6B6B;
+    /* correo inválido */
+
+    --radius-pill: 999px;
+    /* botones, inputs, etiquetas */
+    --radius-card: 24px;
+    /* tarjetas e imagen de Nosotros */
+
+    --font-main: "Inter", Arial, sans-serif;
+    --space-section: 64px;
+    /* espacio arriba y abajo de cada sección */
+    --max-width: 1120px;
+    /* ancho máximo del contenido */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-bg);
+    color: var(--color-text);
+}
