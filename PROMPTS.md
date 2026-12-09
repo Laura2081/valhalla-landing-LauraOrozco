@@ -15,7 +15,7 @@ bash
 git checkout -b seccion/inicio
 
 
-# 2
+## 2
 *diferencia entre aria labelledby y aria-label*
 
 IA: 
@@ -36,7 +36,7 @@ html
 
 </section>
 
-# 3
+## 3
 *como hago una pregunta desplegable, es decir wue cuando oprima pueda ver su respuesta solo con html*
 
 IA: 
@@ -50,7 +50,7 @@ html
 <summary> es la pregunta. Siempre se ve, y al hacer clic abre o cierra la respuesta.
 Todo lo demás dentro de <details> es la respuesta, que queda oculta hasta que se abre.
 
-# 4
+## 4
 *un carrusel lo quiero hacer con nav, dame un ejemplo solo html*
 
 IA:
