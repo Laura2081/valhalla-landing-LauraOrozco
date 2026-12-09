@@ -49,3 +49,41 @@ html
 </details>
 <summary> es la pregunta. Siempre se ve, y al hacer clic abre o cierra la respuesta.
 Todo lo demás dentro de <details> es la respuesta, que queda oculta hasta que se abre.
+
+# 4
+*un carrusel lo quiero hacer con nav, dame un ejemplo solo html*
+
+IA:
+Este es un ejemplo de un carrusel de imágenes:
+
+html
+<section aria-labelledby="titulo-galeria">
+  <h2 id="titulo-galeria">Galería</h2>
+
+  <div class="carrusel">
+    <div class="slide" id="slide-1">
+      <img src="img/playa.jpg" alt="Playa al atardecer" width="600" height="400">
+      <p>Playa al atardecer</p>
+    </div>
+
+    <div class="slide" id="slide-2">
+      <img src="img/montana.jpg" alt="Montaña nevada" width="600" height="400">
+      <p>Montaña nevada</p>
+    </div>
+
+    <div class="slide" id="slide-3">
+      <img src="img/ciudad.jpg" alt="Ciudad de noche" width="600" height="400">
+      <p>Ciudad de noche</p>
+    </div>
+  </div>
+
+  <nav aria-label="Galería">
+    <a href="#slide-1">Playa</a>
+    <a href="#slide-2">Montaña</a>
+    <a href="#slide-3">Ciudad</a>
+  </nav>
+</section>
+
+Funciona así: cada slide tiene un id, y cada enlace del <nav> apunta a uno con href="#...". Al hacer clic, el navegador lleva a esa diapositiva.
+
+Igual que antes, con solo HTML las diapositivas se ven una debajo de otra. Para que se vean de lado a lado y se deslicen, .carrusel necesita un poco de CSS

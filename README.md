@@ -11,6 +11,7 @@ Van Rossum, cohorte 8+
 En el plus A elegí bootstrap porque considero que es más rapido en comparación al tailwind. En el plus B me ayude de la IA especialmente en el momento de crear la primer rama y hacer el switch, todo se puede evidenciar en PROMPTS.md donde es claro que pregunté y que respuesta obtuve de la IA.
 
 #### Retos encontrados y cómo los resolviste
-
+Me costo poner las clases en ingles porque mezcle y puse unas en español y otras en ingles, hasta que volvia a ver el documento y me daba cuenta que tocaban todas en ingles.
+El carrusel tambien super dificil, pense que con un nav servia y le dije a la ia que me diera un ejemplo usando este pero realmente no se si sea una buena practica porque segun tengo entendido el nav solo va en el header
 
 ##### Enlaces al repositorio y al sitio publicado.
